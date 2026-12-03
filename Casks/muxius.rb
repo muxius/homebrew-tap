@@ -1,6 +1,6 @@
 cask "muxius" do
-  version "1.0.8"
-  sha256 "10516766312855cb21284450dffd870b117d702081229710c578c80308c2e39b"
+  version "1.0.9"
+  sha256 "453cec1d69e7c530ee6df60024662a8988fb67d7769fb9423d1fc90000e01223"
 
   url "https://dl.muxius.com/macos/Muxius-#{version}-universal.dmg"
   name "Muxius"
