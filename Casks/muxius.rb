@@ -10,7 +10,7 @@ cask "muxius" do
   livecheck do
     url "https://api.muxius.com/api/v2/app/version?platform=macos"
     strategy :json do |json|
-      json["version"]
+      json["versionName"] || json["version"]
     end
   end
 
