@@ -37,3 +37,15 @@ brew upgrade --cask muxius
 brew style Casks/muxius.rb
 brew audit --cask --strict Casks/muxius.rb
 ```
+
+## Engineering Guides
+
+- [How to Remotely Approve Claude Code & Codex CLI Prompts from iPhone with Face ID](https://muxius.com/guides/approve-claude-code-from-iphone)
+- [Zero-Knowledge E2EE Mobile tmux & SSH Cockpit Without Opening Firewall Ports](https://muxius.com/guides/zero-knowledge-mobile-tmux-ssh)
+- [Safe Alternative to `claude --dangerously-skip-permissions` with Face ID Approval Gates](https://muxius.com/guides/claude-code-skip-permissions-safe-alternative)
+- [Monitor & Approve Google Antigravity, OpenAI Codex CLI & Cursor Sessions from iPhone](https://muxius.com/guides/antigravity-codex-cli-mobile-companion)
+- [DIY Mobile SSH + VPN vs Zero-Knowledge E2EE Mobile tmux Comparison](https://muxius.com/guides/mobile-ssh-vpn-vs-e2ee-mobile-tmux)
+- [How to Prevent macOS Sleep from Killing Claude Code, Codex CLI, tmux & SSH Sessions](https://muxius.com/guides/keep-claude-code-ssh-alive-mac-sleep)
+- [How to Get Push, Telegram, Slack & Webhook Alerts When Claude Code Pauses for Approval](https://muxius.com/guides/claude-code-waiting-approval-notifications-telegram-slack)
+- [Run Multiple Claude Code & Codex Sessions in Parallel Without Git Worktree Disk Bloat](https://muxius.com/guides/parallel-ai-coding-agents-tmux-without-git-worktrees)
+- [How to Monitor Overnight Remote GPU & LLM Training over SSH ControlMaster from iPhone](https://muxius.com/guides/monitor-overnight-gpu-training-ssh-from-iphone)
