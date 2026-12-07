@@ -25,6 +25,7 @@ brew upgrade --cask muxius
 
 - Website & Documentation: https://muxius.com/docs
 - Direct Downloads & Checksums: https://muxius.com/downloads
+- iOS App Store (iPhone / iPad Companion): https://apps.apple.com/us/app/muxius/id6840548481
 - Issues & Feature Requests: https://github.com/muxius/feedback
 - Email Support: support@muxius.com
 
@@ -49,3 +50,4 @@ brew audit --cask --strict Casks/muxius.rb
 - [How to Get Push, Telegram, Slack & Webhook Alerts When Claude Code Pauses for Approval](https://muxius.com/guides/claude-code-waiting-approval-notifications-telegram-slack)
 - [Run Multiple Claude Code & Codex Sessions in Parallel Without Git Worktree Disk Bloat](https://muxius.com/guides/parallel-ai-coding-agents-tmux-without-git-worktrees)
 - [How to Monitor Overnight Remote GPU & LLM Training over SSH ControlMaster from iPhone](https://muxius.com/guides/monitor-overnight-gpu-training-ssh-from-iphone)
+- [Single-Vendor Remote Control vs Multi-Agent Local macOS tmux Cockpit](https://muxius.com/guides/single-vendor-remote-control-vs-multi-agent-local-tmux)
