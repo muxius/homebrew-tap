@@ -51,3 +51,9 @@ brew audit --cask --strict Casks/muxius.rb
 - [Run Multiple Claude Code & Codex Sessions in Parallel Without Git Worktree Disk Bloat](https://muxius.com/guides/parallel-ai-coding-agents-tmux-without-git-worktrees)
 - [How to Monitor Overnight Remote GPU & LLM Training over SSH ControlMaster from iPhone](https://muxius.com/guides/monitor-overnight-gpu-training-ssh-from-iphone)
 - [Single-Vendor Remote Control vs Multi-Agent Local macOS tmux Cockpit](https://muxius.com/guides/single-vendor-remote-control-vs-multi-agent-local-tmux)
+
+### Multilingual Engineering Guides (日本語 · 繁體中文 · 한국어)
+
+- **日本語ガイド一覧**: [muxius.com/ja/guides](https://muxius.com/ja/guides) — [Face ID リモート承認](https://muxius.com/ja/guides/approve-claude-code-from-iphone) · [安全承認ゲート](https://muxius.com/ja/guides/claude-code-skip-permissions-safe-alternative) · [Mac スリープ切断対策](https://muxius.com/ja/guides/keep-claude-code-ssh-alive-mac-sleep)
+- **繁體中文技術指南**: [muxius.com/zh-Hant/guides](https://muxius.com/zh-Hant/guides) — [Face ID 遠端審批](https://muxius.com/zh-Hant/guides/approve-claude-code-from-iphone) · [安全審批關卡](https://muxius.com/zh-Hant/guides/claude-code-skip-permissions-safe-alternative) · [Mac 休眠保活](https://muxius.com/zh-Hant/guides/keep-claude-code-ssh-alive-mac-sleep)
+- **한국어 엔지니어링 가이드**: [muxius.com/ko/guides](https://muxius.com/ko/guides) — [Face ID 원격 승인](https://muxius.com/ko/guides/approve-claude-code-from-iphone) · [안전 승인 게이트](https://muxius.com/ko/guides/claude-code-skip-permissions-safe-alternative) · [macOS 절전 끊김 방지](https://muxius.com/ko/guides/keep-claude-code-ssh-alive-mac-sleep)
