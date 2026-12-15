@@ -4,7 +4,7 @@ cask "muxius" do
 
   url "https://dl.muxius.com/macos/Muxius-#{version}-universal.dmg"
   name "Muxius"
-  desc "Local-first macOS tmux & SSH cockpit with Crypto v4 E2EE mobile approval"
+  desc "Local-first macOS tmux & SSH workspace with E2EE mobile approval"
   homepage "https://muxius.com/"
 
   livecheck do
