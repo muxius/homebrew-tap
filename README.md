@@ -66,3 +66,10 @@ brew audit --cask --strict Casks/muxius.rb
 - **日本語ガイド一覧**: [muxius.com/ja/guides](https://muxius.com/ja/guides): [Mac・Windows WSL2・Linux 遠隔AI開発](https://muxius.com/ja/guides/cross-platform-remote-ai-coding-workspace-mac-windows-linux) · [Face ID リモート承認](https://muxius.com/ja/guides/approve-claude-code-from-iphone) · [安全承認ゲート](https://muxius.com/ja/guides/claude-code-skip-permissions-safe-alternative) · [Mac スリープ切断対策](https://muxius.com/ja/guides/keep-claude-code-ssh-alive-mac-sleep)
 - **繁體中文技術指南**: [muxius.com/zh-Hant/guides](https://muxius.com/zh-Hant/guides): [Mac・Windows WSL2・Linux 跨端遠端開發](https://muxius.com/zh-Hant/guides/cross-platform-remote-ai-coding-workspace-mac-windows-linux) · [Face ID 遠端審批](https://muxius.com/zh-Hant/guides/approve-claude-code-from-iphone) · [安全審批關卡](https://muxius.com/zh-Hant/guides/claude-code-skip-permissions-safe-alternative) · [Mac 休眠保活](https://muxius.com/zh-Hant/guides/keep-claude-code-ssh-alive-mac-sleep)
 - **한국어 엔지니어링 가이드**: [muxius.com/ko/guides](https://muxius.com/ko/guides): [Mac·Windows WSL2·Linux 원격 AI 개발](https://muxius.com/ko/guides/cross-platform-remote-ai-coding-workspace-mac-windows-linux) · [Face ID 원격 승인](https://muxius.com/ko/guides/approve-claude-code-from-iphone) · [안전 승인 게이트](https://muxius.com/ko/guides/claude-code-skip-permissions-safe-alternative) · [macOS 절전 끊김 방지](https://muxius.com/ko/guides/keep-claude-code-ssh-alive-mac-sleep)
+
+### 简体中文工程技术指南
+
+- [免开端口转发：跨五端远程操控 Windows WSL2、Linux 与 macOS AI 开发工作区](https://muxius.com/zh-Hans/guides/cross-platform-remote-ai-coding-workspace-mac-windows-linux)
+- [如何用 iPhone Face ID 远程安全审批 Claude Code 与 Codex CLI 确认提示](https://muxius.com/zh-Hans/guides/approve-claude-code-from-iphone)
+- [claude --dangerously-skip-permissions 的安全替代方案：Face ID 移动审批门禁](https://muxius.com/zh-Hans/guides/claude-code-skip-permissions-safe-alternative)
+- [如何防止 macOS 休眠锁屏中断 Claude Code、Codex CLI、tmux 与 SSH 会话](https://muxius.com/zh-Hans/guides/keep-claude-code-ssh-alive-mac-sleep)
