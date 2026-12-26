@@ -73,3 +73,7 @@ brew audit --cask --strict Casks/muxius.rb
 - [如何用 iPhone Face ID 远程安全审批 Claude Code 与 Codex CLI 确认提示](https://muxius.com/zh-Hans/guides/approve-claude-code-from-iphone)
 - [claude --dangerously-skip-permissions 的安全替代方案：Face ID 移动审批门禁](https://muxius.com/zh-Hans/guides/claude-code-skip-permissions-safe-alternative)
 - [如何防止 macOS 休眠锁屏中断 Claude Code、Codex CLI、tmux 与 SSH 会话](https://muxius.com/zh-Hans/guides/keep-claude-code-ssh-alive-mac-sleep)
+
+## License
+
+Cask formulae and packaging scripts in this tap repository are MIT-licensed; distributed Muxius application binaries are governed by https://muxius.com/terms.
